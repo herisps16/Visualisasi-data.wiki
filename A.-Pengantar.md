@@ -12,7 +12,7 @@ Manfaat dari visualisasi data diantaranya adalah:
 
 ### **Contoh penyajian data dalam grafis**
 
-![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/pie%20pengantar.PNG)
+![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/pengantar.PNG)
 
 
 
