@@ -17,3 +17,30 @@ Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) y
 - Unduh file master Codeigniter v3.x.x
 - Extrak file CI dan letakkan folder CI pada folder `htdocs` Xampp. Nama folder yang kita gunakan adalah `visin-gcharts`.
 - Pastikan Xampp sudah berjalan dan akses melalui browser ke alamat `localhost/visin-gcharts.`
+
+### **Instalasi Uikit**
+
+Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter. Berikut ini adalah langkah untuk mengintegrasikan Uikit kedalam Codeigniter:
+
+- Unduh Uikit dari web resmi. Versi yang kita gunakan adalah Uikit Versi 3.
+- Buat folder pada proyek Codeigniter dengan nama `vendor`. Simpan folder CSS dan JS dari Uikit kedalam folder vendor/uikit/.
+- Buka file `application/config/autoload.php` dan cari baris kode `$autoload['helper']=array().` Update menjadi `$autoload['helper']=array('url')` agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti base_url().
+- Buat file `application/views/visin.php` dan isi dengan kode berikut :
+
+'''<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+?><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visin Google Charts</title>
+<link rel="stylesheet" href="<?php echo base_url('vendor/uikit/css/'); ?>uikit.css">
+</head>
+<body>
+<div class="uk-flex uk-flex-column uk-flex-middle uk-flex-center uk-height-viewport" style="background-color:#ccc; height:300px;">
+<span>Hello</span>  
+<div uk-spinner></div>
+</div>
+<script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"></script>
+</body>
+</html>'''
