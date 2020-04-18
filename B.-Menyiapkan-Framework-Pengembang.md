@@ -72,9 +72,9 @@ $route['default_controller'] = 'visin';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
 ```
-- Jengjeng! :) Uikit sudah berhasil dipasang di Codeigniter akses di browser `localhost/visualisasi-data`
+- Jengjeng! :) Uikit sudah berhasil dipasang di Codeigniter akses di browser `localhost/visualisasi-data` spinner yang berada di tengah halaman.
 
-![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/desktop.PNG)
+![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/instalasiuikit.PNG)
 
 ### **Instalasi Google Charts**
 
@@ -147,7 +147,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 - Jengjeng! pertama sudah berhasil di tampilkan buka menggunakan browser dengan memasukan alamat `localhost/visualisasi-data`
 
-![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/visualisasi%20pertama.PNG) Visualisasi
+![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/hasil%20pie.PNG) 
 
 
 
