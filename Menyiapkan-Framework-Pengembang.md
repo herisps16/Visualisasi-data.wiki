@@ -27,7 +27,7 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 - Buka file `application/config/autoload.php` dan cari baris kode `$autoload['helper']=array().` Update menjadi `$autoload['helper']=array('url')` agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti base_url().
 - Buat file `application/views/visin.php` dan isi dengan kode berikut :
 
-```java
+```
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 ?><!DOCTYPE html>
@@ -45,7 +45,30 @@ defined('BASEPATH') OR exit('No direct script access allowed');
   <script src="<?php echo base_url('vendor/uikit/js/'); ?>uikit.js"> 
   </script>
 </body>
-</html>```
+</html>
+```
 
-- Selanjutnya membuat file 'application/views/visin.php'
+- Selanjutnya membuat file `application/controllers/Visin.php` dan isi dengan kode dibawah ini. Fungsi `$this->load->view('visin');` akan menampilkan view ke file `view/visin.php`
 
+```
+<?php
+defined('BASEPATH') OR exit('No direct script access allowed');
+  class Visin extends CI_Controller {
+  public function index(){
+	$this->load->view('visin');
+  }
+}
+```
+
+- Selanjutnya Update File `application/config/routes.php`. Cari kode 
+```
+$route['default_controller'] = 'welcome';
+$route['404_override'] = '';
+$route['translate_uri_dashes'] = FALSE;
+```
+dan di ganti menjadi 
+```
+$route['default_controller'] = 'visin';
+$route['404_override'] = '';
+$route['translate_uri_dashes'] = FALSE;
+```
