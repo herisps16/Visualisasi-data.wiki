@@ -60,7 +60,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 }
 ```
 
-- Selanjutnya Update File `application/config/routes.php`. Cari kode 
+- Selanjutnya Update File `application/config/routes.php`. Cari kode ( letaknya paling bawah ) 
 ```
 $route['default_controller'] = 'welcome';
 $route['404_override'] = '';
@@ -72,3 +72,6 @@ $route['default_controller'] = 'visin';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
 ```
+- Jengjeng! :) Uikit sudah berhasil dipasang di Codeigniter. Kode pada langkah 4 akan membuat spinner yang berada di tengah halaman.
+
+![](https://github.com/herisps16/Visualisasi-Informasi/blob/master/assets/gambar/desktop.PNG)
