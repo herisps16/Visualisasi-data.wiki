@@ -2,7 +2,7 @@ Untuk menyajikan data yang besar sekaligus maka kita perlu mengerjakan visualisa
 
 - Menentukan data row yang akan kita ilah. data row merupakan sekumpulan baris data yang memuat beberapa variabel informasi. Tabel di bawah ini merupakan contoh data row. Data row berasal dari satu atau beberapa tabel dalam sql, misalnya , atau berasal dari sumber lain misal API sebuah sistem atau file excel. Tahapan pertama yang harus kita siapkan dalam visualisasi data adalah memastikan bahwa data yang kita miliki sudah dalam bentuk terstruktur dalam baris data. contohnya sebagai berikut:
 
-|Nim|gender|semester|ipk|
+|Nim|gender|semester|IPK|
 |---|------|--------|---|
 |0786373 | L | 3 | 3.25 |
 | 0786374 | P | 3 | 3.45 |
