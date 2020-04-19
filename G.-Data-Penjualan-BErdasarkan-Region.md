@@ -188,5 +188,6 @@ Kode diatas menjukkan bahwa grafik digambar pada elemen dengan id region seperti
  ...
 ```
 Jalankan browser maka akan terlihat tampilan seperti berikut:
+
 ![](https://github.com/herisps16/Visualisasi-data/blob/master/assets/gambar/layout2.PNG)
 
